@@ -1,0 +1,446 @@
+{
+  "9": {
+    "False": "Female",
+    "True": "Male"
+  },
+  "0": "No coding table (naturally coded variable)",
+  "10": {
+    "[11012, 51.5175, -0.1001]": "Barts",
+    "[11021, 52.48, -1.9025]": "Birmingham",
+    "[11011, 51.4536, -2.5975]": "Bristol",
+    "[11008, 53.5933, -2.2966]": "Bury",
+    "[11003, 51.4816, -3.1791]": "Cardiff",
+    "[11024, 52.9861, -1.9861]": "Cheadle (revisit)",
+    "[11020, 51.3765, -0.1099]": "Croydon",
+    "[11005, 55.9533, -3.1883]": "Edinburgh",
+    "[11004, 55.8611, -4.25]": "Glasgow",
+    "[11018, 51.4672, -0.357]": "Hounslow",
+    "[11010, 53.8007, -1.5502]": "Leeds",
+    "[11016, 53.4072, -2.9917]": "Liverpool",
+    "[11001, 53.479, -2.2452]": "Manchester",
+    "[11017, 54.5767, -1.2355]": "Middlesbrough",
+    "[11009, 54.978, -1.6102]": "Newcastle",
+    "[11013, 52.9548, -1.1581]": "Nottingham",
+    "[11002, 51.752, -1.2577]": "Oxford",
+    "[11007, 51.4543, -0.9781]": "Reading",
+    "[11014, 53.3811, -1.4701]": "Sheffield",
+    "[10003, 53.4098, -2.1576]": "Stockport (pilot)",
+    "[11006, 53.0027, -2.1794]": "Stoke",
+    "[11022, 51.6214, -3.9436]": "Swansea",
+    "[11023, 53.046, -2.9917]": "Wrexham",
+    "[11025, 52.9861, -1.9861]": "Cheadle (imaging)",
+    "[11026, 51.4543, -0.9781]": "Reading (imaging)",
+    "[11027, 54.978, -1.6102]": "Newcastle (imaging)",
+    "[11028, 51.4536, -2.5975]": "Bristol (imaging)"
+  },
+  "170": {},
+  "100286": {
+    "1": "A house or bungalow",
+    "2": "A flat, maisonette or apartment",
+    "3": "Mobile or temporary structure (i.e. caravan)",
+    "4": "Sheltered accommodation",
+    "5": "Care home",
+    "0": "None of the above"
+  },
+  "100287": {
+    "1": "Own outright (by you or someone in your household)",
+    "2": "Own with a mortgage",
+    "3": "Rent - from local authority, local council, housing association",
+    "4": "Rent - from private landlord or letting agency",
+    "5": "Pay part rent and part mortgage (shared ownership)",
+    "6": "Live in accommodation rent free",
+    "0": "None of the above"
+  },
+  "100290": {
+    "1": "Less than a year"
+  },
+  "100291": {},
+  "100293": {
+    "1": "None",
+    "2": "One",
+    "3": "Two",
+    "4": "Three",
+    "5": "Four or more"
+  },
+  "100294": {
+    "1": "Less than 18,000",
+    "2": "18,000 to 30,999",
+    "3": "31,000 to 51,999",
+    "4": "52,000 to 100,000",
+    "5": "Greater than 100,000"
+  },
+  "100298": {
+    "1": "Less than once a week"
+  },
+  "100300": {
+    "1": "Less than one mile"
+  },
+  "100301": {
+    "1": "Never/rarely",
+    "2": "Sometimes",
+    "3": "Usually",
+    "4": "Always"
+  },
+  "100306": {},
+  "100307": {},
+  "100313": {
+    "1": "Slow pace",
+    "2": "Steady average pace",
+    "3": "Brisk pace"
+  },
+  "100314": {
+    "0": "None",
+    "1": "1-5 times a day",
+    "2": "6-10 times a day",
+    "3": "11-15 times a day",
+    "4": "16-20 times a day",
+    "5": "More than 20 times a day"
+  },
+  "100317": {
+    "1": "Once in the last 4 weeks",
+    "2": "2-3 times in the last 4 weeks",
+    "3": "Once a week",
+    "4": "2-3 times a week",
+    "5": "4-5 times a week",
+    "6": "Every day"
+  },
+  "100318": {
+    "1": "Less than 15 minutes",
+    "2": "Between 15 and 30 minutes",
+    "3": "Between 30 minutes and 1 hour",
+    "4": "Between 1 and 1.5 hours",
+    "5": "Between 1.5 and 2 hours",
+    "6": "Between 2 and 3 hours",
+    "7": "Over 3 hours"
+  },
+  "100327": {
+    "1": "Almost daily",
+    "2": "2-4 times a week",
+    "3": "About once a week",
+    "4": "About once a month",
+    "5": "Once every few months",
+    "6": "Never or almost never",
+    "7": "No friends/family outside household"
+  },
+  "100329": {
+    "1": "Less than an hour a day"
+  },
+  "100334": {
+    "1": "Never/rarely",
+    "2": "Sometimes",
+    "3": "Often",
+    "4": "Most of the time",
+    "0": "Do not drive on the motorway"
+  },
+  "100335": {
+    "0": "Never used mobile phone at least once per week",
+    "1": "One year or less",
+    "2": "Two to four years",
+    "3": "Five to eight years",
+    "4": "More than eight years"
+  },
+  "100336": {
+    "0": "Less than 5mins",
+    "1": "5-29 mins",
+    "2": "30-59 mins",
+    "3": "1-3 hours",
+    "4": "4-6 hours",
+    "5": "More than 6 hours"
+  },
+  "100341": {
+    "1": "Not at all easy",
+    "2": "Not very easy",
+    "3": "Fairly easy",
+    "4": "Very easy"
+  },
+  "100342": {
+    "1": "Definitely a 'morning' person",
+    "2": "More a 'morning' than 'evening' person",
+    "3": "More an 'evening' than a 'morning' person",
+    "4": "Definitely an 'evening' person"
+  },
+  "100343": {
+    "1": "Never/rarely",
+    "2": "Sometimes",
+    "3": "Usually"
+  },
+  "100345": {
+    "True": "Yes",
+    "False": "No"
+  },
+  "100346": {
+    "0": "Never/rarely",
+    "1": "Sometimes",
+    "2": "Often",
+    "3": "All of the time"
+  },
+  "100347": {
+    "1": "Yes, on most or all days",
+    "2": "Only occasionally",
+    "3": "No"
+  },
+  "100348": {
+    "1": "Smoked on most or all days",
+    "2": "Smoked occasionally",
+    "3": "Just tried once or twice",
+    "4": "I have never smoked"
+  },
+  "100370": {
+    "1": "Yes, one household member smokes",
+    "2": "Yes, more than one household member smokes",
+    "0": "No"
+  },
+  "100402": {
+    "1": "Daily or almost daily",
+    "2": "Three or four times a week",
+    "3": "Once or twice a week",
+    "4": "One to three times a month",
+    "5": "Special occasions only",
+    "6": "Never"
+  },
+  "100420": {
+    "1": "England",
+    "2": "Wales",
+    "3": "Scotland",
+    "4": "Northern Ireland",
+    "5": "Republic of Ireland",
+    "6": "Elsewhere"
+  },
+  "100430": {
+    "1": "Right-handed",
+    "2": "Left-handed",
+    "3": "Use both right and left hands equally"
+  },
+  "100432": {
+    "1": "Get very tanned",
+    "2": "Get moderately tanned",
+    "3": "Get mildly or occasionally tanned",
+    "4": "Never tan, only burn"
+  },
+  "100349": {
+    "True": "Yes",
+    "False": "No"
+  },
+  "100484": {
+    "1": "Not at all",
+    "2": "Several days",
+    "3": "More than half the days",
+    "4": "Nearly every day"
+  },
+  "100501": {
+    "5": "Almost daily",
+    "4": "2-4 times a week",
+    "3": "About once a week",
+    "2": "About once a month",
+    "1": "Once every few months",
+    "0": "Never or almost never"
+  },
+  "100504": {},
+  "100352": {
+    "True": "Yes",
+    "False": "No"
+  },
+  "100508": {
+    "1": "Excellent",
+    "2": "Good",
+    "3": "Fair",
+    "4": "Poor"
+  },
+  "100639": {
+    "0": "Never/rarely",
+    "1": "Sometimes",
+    "2": "Often"
+  },
+  "100539": {
+    "1": "No falls",
+    "2": "Only one fall",
+    "3": "More than one fall"
+  },
+  "100540": {
+    "1": "No - weigh about the same",
+    "2": "Yes - gained weight",
+    "0": "Yes - lost weight"
+  },
+  "100603": {
+    "True": "Yes - you will be asked about this later by an interviewer",
+    "False": "No"
+  },
+  "100579": {
+    "True": "Yes",
+    "False": "No"
+  },
+  "100584": {},
+  "100599": {
+    "True": "Yes",
+    "False": "No"
+  },
+  "7": {
+    "True": "Yes",
+    "False": "No"
+  },
+  "100267": {
+    "True": "Yes",
+    "False": "No"
+  },
+  "100305": {
+    "1": "College or University degree",
+    "2": "A levels/AS levels or equivalent",
+    "3": "O levels/GCSEs or equivalent",
+    "4": "CSEs or equivalent",
+    "5": "NVQ or HND or HNC or equivalent",
+    "6": "Other professional qualifications eg: nursing, teaching",
+    "0": "None of the above"
+  },
+  "100292": {
+    "1": "Husband, wife or partner",
+    "2": "Son and/or daughter (include step-children)",
+    "3": "Brother and/or sister",
+    "4": "Mother and/or father",
+    "5": "Grandparent",
+    "6": "Grandchild",
+    "7": "Other related",
+    "8": "Other unrelated"
+  },
+  "100295": {
+    "1": "In paid employment or self-employed",
+    "2": "Retired",
+    "3": "Looking after home and/or family",
+    "4": "Unable to work because of sickness or disability",
+    "5": "Unemployed",
+    "6": "Doing unpaid or voluntary work",
+    "7": "Full or part-time student",
+    "0": "None of the above"
+  },
+  "100299": {
+    "1": "Car/motor vehicle",
+    "2": "Walk",
+    "3": "Public transport",
+    "4": "Cycle",
+    "0": "None of the above"
+  },
+  "100502": {
+    "1": "Serious illness, injury or assault to yourself",
+    "2": "Serious illness, injury or assault of a close relative",
+    "3": "Death of a close relative",
+    "4": "Death of a spouse or partner",
+    "5": "Marital separation/divorce",
+    "6": "Financial difficulties",
+    "0": "None of the above"
+  },
+  "100538": {
+    "1": "Mouth ulcers",
+    "2": "Painful gums",
+    "3": "Bleeding gums",
+    "4": "Loose teeth",
+    "5": "Toothache",
+    "6": "Dentures",
+    "0": "None of the above"
+  },
+  "100605": {
+    "1": "Heart attack",
+    "2": "Angina",
+    "3": "Stroke",
+    "4": "High blood pressure",
+    "0": "None of the above"
+  },
+  "100610": {
+    "5": "Blood clot in the leg (DVT)",
+    "7": "Blood clot in the lung",
+    "6": "Emphysema/chronic bronchitis",
+    "8": "Asthma",
+    "9": "Hayfever, allergic rhinitis or eczema",
+    "0": "None of the above"
+  },
+  "100626": {
+    "1": "Cholesterol lowering medication",
+    "2": "Blood pressure medication",
+    "3": "Insulin",
+    "4": "Hormone replacement therapy",
+    "5": "Oral contraceptive pill or minipill",
+    "0": "None of the above"
+  },
+  "100628": {
+    "1": "Aspirin",
+    "2": "Ibuprofen (e.g. Nurofen)",
+    "3": "Paracetamol",
+    "4": "Ranitidine (e.g. Zantac)",
+    "5": "Omeprazole (e.g. Zanprol)",
+    "6": "Laxatives (e.g. Dulcolax, Senokot)",
+    "0": "None of the above"
+  },
+  "100629": {
+    "1": "Vitamin A",
+    "2": "Vitamin B",
+    "3": "Vitamin C",
+    "4": "Vitamin D",
+    "5": "Vitamin E",
+    "6": "Folic acid or Folate (Vit B9)",
+    "7": "Multivitamins +/- minerals",
+    "0": "None of the above"
+  },
+  "100553": {
+    "1": "Headache",
+    "2": "Facial pain",
+    "3": "Neck or shoulder pain",
+    "4": "Back pain",
+    "5": "Stomach or abdominal pain",
+    "6": "Hip pain",
+    "7": "Knee pain",
+    "8": "Pain all over the body",
+    "0": "None of the above"
+  },
+  "100328": {
+    "1": "Sports club or gym",
+    "2": "Pub or social club",
+    "3": "Religious group",
+    "4": "Adult education class",
+    "5": "Other group activity",
+    "0": "None of the above"
+  },
+  "100316": {
+    "1": "Walking for pleasure (not as a means of transport)",
+    "2": "Other exercises (eg: swimming, cycling, keep fit, bowling)",
+    "3": "Strenuous sports",
+    "4": "Light DIY (eg: pruning, watering the lawn)",
+    "5": "Heavy DIY (eg: weeding, lawn mowing, carpentry, digging)",
+    "0": "None of the above"
+  },
+  "90": {
+    "0": "Never",
+    "1": "Previous",
+    "2": "Current"
+  },
+  "91": {
+    "[true, 4, false]": "England/Wales - Urban - sparse | England/Wales - Urban - less sparse",
+    "[true, 3, false]": "England/Wales - Town and Fringe - sparse",
+    "[true, 1, false]": "England/Wales - Village - sparse | England/Wales - Village - less sparse",
+    "[true, 0, true]": "England/Wales - Hamlet and Isolated dwelling - sparse | England/Wales - Hamlet and Isolated Dwelling - less sparse",
+    "[true, 2, false]": "England/Wales - Town and Fringe - less sparse",
+    "[null, null, null]": "Postcode not linkable",
+    "[false, 4, false]": "Scotland - Large Urban Area",
+    "[false, 3, false]": "Scotland - Other Urban Area",
+    "[false, 2, false]": "Scotland - Accessible Small Town",
+    "[false, 2, true]": "Scotland - Remote Small Town | Scotland - Very Remote Small Town",
+    "[false, 1, false]": "Scotland - Accessible Rural",
+    "[false, 0, true]": "Scotland - Remote Rural | Scotland - Very Remote Rural"
+  },
+  "1001": {},
+  "1002": {
+    "True": "Caucasian"
+  },
+  "682": {
+    "0": "No kinship found",
+    "1": "At least one relative identified",
+    "10": "Ten or more third-degree relatives identified"
+  },
+  "156": {
+    "100": "No known previous psychiatric episodes",
+    "110": "One or more previous psychiatric episodes with this Health Care Provider",
+    "120": "One or more previous psychiatric episodes with another Health Care Provider",
+    "180": "Not applicable",
+    "190": "Not known",
+    "210": "Readmitted following break from inpatient care",
+    "220": "Direct transfer from or within a psychiatric hospital"
+  },
+  "2535": {}
+}

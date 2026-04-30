@@ -1,0 +1,158 @@
+,col_id,ohe_meaning,short_ohe
+0,670,None of the above,none
+1,670,Mobile or temporary structure (i.e. caravan),mobile_struct
+2,670,Care home,care_home
+3,670,A house or bungalow,house
+4,670,Sheltered accommodation,sheltered
+5,670,"A flat, maisonette or apartment",flat_apart
+6,680,Pay part rent and part mortgage (shared ownership),shared_own
+7,680,Own outright (by you or someone in your household),own_outright
+8,680,"Rent - from local authority, local council, housing association",rent_social
+9,680,Live in accommodation rent free,rent_free
+10,680,Own with a mortgage,own_mortgage
+11,680,None of the above,none
+12,680,Rent - from private landlord or letting agency,rent_private
+13,1647,Wales,wales
+14,1647,Northern Ireland,north_ireland
+15,1647,Republic of Ireland,republic_ireland
+16,1647,Scotland,scotland
+17,1647,England,england
+18,1647,Elsewhere,elsewhere
+19,1707,Use both right and left hands equally,both_hands
+20,1707,Left-handed,left
+21,1707,Right-handed,right
+22,1727,Get very tanned,very_tan
+23,1727,Get moderately tanned,moderat_tan
+24,1727,Get mildly or occasionally tanned,mild_tan
+25,1727,"Never tan, only burn",burn_only
+26,2724,Not sure - other reason,not_sure
+27,2724,Not sure - had a hysterectomy,hysterectomy
+28,2724,No,no
+29,2724,Yes,yes
+30,6138,None of the above,none
+31,6138,CSEs or equivalent,cse
+32,6138,NVQ or HND or HNC or equivalent,nvq_hnd_hnc
+33,6138,College or University degree,college_university
+34,6138,A levels/AS levels or equivalent,a_levels
+35,6138,O levels/GCSEs or equivalent,gcse
+36,6138,"Other professional qualifications eg: nursing, teaching",prof_qual
+37,6141,Grandparent,grandparent
+38,6141,Other unrelated,other_unrelated
+39,6141,Other related,other_related
+40,6141,Son and/or daughter (include step-children),child
+41,6141,Mother and/or father,parent
+42,6141,Grandchild,grandchild
+43,6141,"Husband, wife or partner",partner
+44,6141,Brother and/or sister,sibling
+45,6142,Looking after home and/or family,home_family
+46,6142,Unable to work because of sickness or disability,disability
+47,6142,Retired,retired
+48,6142,Unemployed,unemployed
+49,6142,In paid employment or self-employed,employed
+0,6142,Full or part-time student,student
+1,6142,Doing unpaid or voluntary work,volunteer
+2,6142,None of the above,none
+3,6143,Walk,walk
+4,6143,Car/motor vehicle,car_motor
+5,6143,Public transport,public_trans
+6,6143,Cycle,cycle
+7,6143,None of the above,none
+8,6145,Death of a close relative,death_relative
+9,6145,Marital separation/divorce,divorce
+10,6145,Financial difficulties,finance_diff
+11,6145,Death of a spouse or partner,death_partner
+12,6145,"Serious illness, injury or assault to yourself",illness_self
+13,6145,None of the above,none
+14,6145,"Serious illness, injury or assault of a close relative",illness_relative
+15,6149,Toothache,toothache
+16,6149,Painful gums,pain_gums
+17,6149,Mouth ulcers,mouth_ulcers
+18,6149,Loose teeth,loose_teeth
+19,6149,None of the above,none
+20,6149,Dentures,dentures
+21,6149,Bleeding gums,bleed_gums
+22,6150,Angina,angina
+23,6150,None of the above,none
+24,6150,High blood pressure,high_bp
+25,6150,Stroke,stroke
+26,6150,Heart attack,heart_attack
+27,6152,"Hayfever, allergic rhinitis or eczema",hayfever_eczema
+28,6152,None of the above,none
+29,6152,Blood clot in the leg (DVT),dvt
+30,6152,Blood clot in the lung,lung_clot
+31,6152,Asthma,asthma
+32,6152,Emphysema/chronic bronchitis,emphysema
+33,6153,Blood pressure medication,bp_meds
+34,6153,None of the above,none
+35,6153,Insulin,insulin
+36,6153,Hormone replacement therapy,hrt
+37,6153,Oral contraceptive pill or minipill,contraceptive
+38,6153,Cholesterol lowering medication,chol_meds
+39,6154,"Laxatives (e.g. Dulcolax, Senokot)",laxatives
+40,6154,None of the above,none
+41,6154,Paracetamol,paracetamol
+42,6154,Aspirin,aspirin
+43,6154,Ranitidine (e.g. Zantac),ranitidine
+44,6154,Ibuprofen (e.g. Nurofen),ibuprofen
+45,6154,Omeprazole (e.g. Zanprol),omeprazole
+46,6155,Vitamin D,vitamin_d
+47,6155,None of the above,none
+48,6155,Vitamin E,vitamin_e
+49,6155,Multivitamins +/- minerals,multivit
+0,6155,Vitamin B,vitamin_b
+1,6155,Vitamin C,vitamin_c
+2,6155,Folic acid or Folate (Vit B9),folic_acid
+3,6155,Vitamin A,vitamin_a
+4,6159,Pain all over the body,body_pain
+5,6159,Headache,headache
+6,6159,Neck or shoulder pain,neck_shoulder
+7,6159,Hip pain,hip_pain
+8,6159,Facial pain,face_pain
+9,6159,Stomach or abdominal pain,stomach_pain
+10,6159,None of the above,none
+11,6159,Back pain,back_pain
+12,6159,Knee pain,knee_pain
+13,6160,None of the above,none
+14,6160,Adult education class,education
+15,6160,Religious group,religious
+16,6160,Sports club or gym,sports_club
+17,6160,Pub or social club,social_club
+18,6160,Other group activity,other_group
+19,6162,Cycle,cycle
+20,6162,Car/motor vehicle,car_motor
+21,6162,Public transport,public_trans
+22,6162,Walk,walk
+23,6162,None of the above,none
+24,6164,"Other exercises (eg: swimming, cycling, keep fit, bowling)",other_exercise
+25,6164,None of the above,none
+26,6164,"Light DIY (eg: pruning, watering the lawn)",light_diy
+27,6164,Strenuous sports,strenuous
+28,6164,"Heavy DIY (eg: weeding, lawn mowing, carpentry, digging)",heavy_diy
+29,6164,Walking for pleasure (not as a means of transport),walk_pleasure
+30,21000,White and Asian,white_asian
+31,21000,Mixed,mixed
+32,21000,Any other white background,white_other
+33,21000,British,british
+34,21000,White,white
+35,21000,Chinese,chinese
+36,21000,Any other Asian background,asian_other
+37,21000,Any other Black background,black_other
+38,21000,Pakistani,pakistani
+39,21000,Caribbean,caribbean
+40,21000,Bangladeshi,bangladeshi
+41,21000,Irish,irish
+42,21000,Any other mixed background,mixed_other
+43,21000,White and Black African,white_black_afr
+44,21000,Indian,indian
+45,21000,Asian or Asian British,asian_british
+46,21000,Other ethnic group,ethnic_other
+47,21000,Black or Black British,black_british
+48,21000,White and Black Caribbean,white_black_carib
+49,21000,African,african
+0,41151,No known previous psychiatric episodes,no_prev_episods
+1,41151,Readmitted following break from inpatient care,readmitted
+2,41151,One or more previous psychiatric episodes with this Health Care Provider,prev_psych_this_hcp
+3,41151,Direct transfer from or within a psychiatric hospital,direct_transfer
+4,41151,Not applicable,not_applicable
+5,41151,One or more previous psychiatric episodes with another Health Care Provider,prev_psych_other_hcp
+6,41151,Not known,not_known

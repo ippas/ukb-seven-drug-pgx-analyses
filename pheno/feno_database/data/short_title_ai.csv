@@ -1,0 +1,570 @@
+,col_id,title,short_title
+0,31,Sex,sex
+1,34,Year of birth,year_birth
+2,46,Hand grip strength (left),grip_strength_left
+3,47,Hand grip strength (right),grip_strength_right
+4,48,Waist circumference,waist_circ
+5,49,Hip circumference,hip_circ
+6,50,Standing height,standing_height
+7,51,Seated height,seated_height
+8,53,Date of attending assessment centre,assessment_date
+9,54,UK Biobank assessment centre,assessment_centre
+10,78,"Heel bone mineral density (BMD) T-score, automated",heel_bmd_tscore
+11,102,"Pulse rate, automated reading",pulse_rate
+12,129,Place of birth in UK - north co-ordinate,birth_lat_uk
+13,130,Place of birth in UK - east co-ordinate,birth_long_uk
+14,403,Number of times snap-button pressed,snap_button_count
+15,404,Duration to first press of snap-button in each round,snap_button_first_duration
+16,630,Touchscreen duration,touchscreen_duration
+17,670,Type of accommodation lived in,accommodation_type
+18,680,Own or rent accommodation lived in,accommodation_ownership
+19,699,Length of time at current address,address_duration
+20,709,Number in household,household_size
+21,728,Number of vehicles in household,vehicles_household
+22,738,Average total household income before tax,household_income
+23,757,Time employed in main current job,job_employment_duration
+24,767,Length of working week for main job,job_week_length
+25,777,Frequency of travelling from home to job workplace,commute_freq
+26,796,Distance between home and job workplace,commute_distance
+27,806,Job involves mainly walking or standing,job_walk_stand
+28,816,Job involves heavy manual or physical work,job_manual_work
+29,826,Job involves shift work,job_shift
+30,845,Age completed full time education,education_completed_age
+31,864,Number of days/week walked 10+ minutes,walk_days_per_week
+32,874,Duration of walks,walk_duration
+33,884,Number of days/week of moderate physical activity 10+ minutes,moderate_activity_days_per_wk
+34,894,Duration of moderate activity,moderate_activity_duration
+35,904,Number of days/week of vigorous physical activity 10+ minutes,vigorous_activity_days_per_wk
+36,914,Duration of vigorous activity,vigorous_activity_duration
+37,924,Usual walking pace,walking_pace
+38,943,Frequency of stair climbing in last 4 weeks,stair_climb_freq_4w
+39,971,Frequency of walking for pleasure in last 4 weeks,walk_pleasure_freq_4w
+40,981,Duration walking for pleasure,walk_pleasure_duration
+41,1011,Frequency of light DIY in last 4 weeks,diy_light_freq_4w
+42,1021,Duration of light DIY,diy_light_duration
+43,1031,Frequency of friend/family visits,visit_freq
+44,1050,Time spend outdoors in summer,outdoor_time_summer
+45,1060,Time spent outdoors in winter,outdoor_time_winter
+46,1070,Time spent watching television (TV),tv_time
+47,1080,Time spent using computer,computer_time
+48,1090,Time spent driving,driving_time
+49,1100,Drive faster than motorway speed limit,speeding_motorway
+0,1110,Length of mobile phone use,mobile_phone_use_length
+1,1120,Weekly usage of mobile phone in last 3 months,mobile_phone_weekly_use_3m
+2,1160,Sleep duration,sleep_duration
+3,1170,Getting up in morning,getup_morning
+4,1180,Morning/evening person (chronotype),chronotype
+5,1190,Nap during day,day_nap
+6,1200,Sleeplessness / insomnia,insomnia
+7,1210,Snoring,snoring
+8,1220,Daytime dozing / sleeping,day_sleep
+9,1239,Current tobacco smoking,tobbaco_current
+10,1249,Past tobacco smoking,tobbaco_past
+11,1259,Smoking/smokers in household,household_smoking
+12,1558,Alcohol intake frequency,alcohol_intake_freq
+13,1647,Country of birth (UK/elsewhere),birth_country
+14,1707,Handedness (chirality/laterality),handedness
+15,1727,Ease of skin tanning,skin_tan_ease
+16,1767,Adopted as a child,adopted
+17,1777,Part of a multiple birth,multiple_birth
+18,1787,Maternal smoking around birth,mother_smoke_birth
+19,1797,Father still alive,father_alive
+20,1807,Father's age at death,father_age_death
+21,1835,Mother still alive,mother_alive
+22,1873,Number of full brothers,brothers_count
+23,1883,Number of full sisters,sisters_count
+24,1920,Mood swings,mood_swings
+25,1930,Miserableness,miserableness
+26,1940,Irritability,irritability
+27,1950,Sensitivity / hurt feelings,sensitivity
+28,1960,Fed-up feelings,fedup_feelings
+29,1970,Nervous feelings,nervous_feelings
+30,1980,Worrier / anxious feelings,anxious_feelings
+31,1990,Tense / 'highly strung',tense
+32,2000,Worry too long after embarrassment,worry_after_embarrassment
+33,2010,Suffer from 'nerves',nerves
+34,2020,"Loneliness, isolation",loneliness_isolation
+35,2030,Guilty feelings,guilty_feelings
+36,2040,Risk taking,risk_taking
+37,2050,Frequency of depressed mood in last 2 weeks,dep_mood_freq_2w
+38,2060,Frequency of unenthusiasm / disinterest in last 2 weeks,unenthusiasm_freq_2w
+39,2070,Frequency of tenseness / restlessness in last 2 weeks,tense_freq_2w
+40,2080,Frequency of tiredness / lethargy in last 2 weeks,tiredness_freq_2w
+41,2090,"Seen doctor (GP) for nerves, anxiety, tension or depression",mental_gp_visit
+42,2100,"Seen a psychiatrist for nerves, anxiety, tension or depression",mental_psychiatrist_visit
+43,2110,Able to confide,confide_ability
+44,2139,Age first had sexual intercourse,age_first_sex
+45,2149,Lifetime number of sexual partners,sex_partners_lifetime
+46,2159,Ever had same-sex intercourse,ever_sex_intercourse
+47,2178,Overall health rating,health_rating
+48,2188,"Long-standing illness, disability or infirmity",long_illness
+49,2207,Wears glasses or contact lenses,glasses
+0,2217,Age started wearing glasses or contact lenses,age_start_glasses
+1,2237,Plays computer games,play_computer_games
+2,2257,Hearing difficulty/problems with background noise,hearing_diff
+3,2296,Falls in the last year,falls_last_year
+4,2306,Weight change compared with 1 year ago,weight_change_1y
+5,2316,Wheeze or whistling in the chest in last year,wheeze_chest_last_year
+6,2335,Chest pain or discomfort,chest_pain
+7,2345,Ever had bowel cancer screening,bowel_cancer_screen
+8,2443,Diabetes diagnosed by doctor,diabetes_diagnosed
+9,2453,Cancer diagnosed by doctor,cancer_diagnosed
+10,2463,Fractured/broken bones in last 5 years,fracture_5y
+11,2473,Other serious medical condition/disability diagnosed by doctor,serious_condition_diagnosed
+12,2492,Taking other prescription medications,other_prescription_meds
+13,2674,Ever had breast cancer screening / mammogram,breast_cancer_screen
+14,2724,Had menopause,menopause
+15,2734,Number of live births,live_births
+16,2784,Ever taken oral contraceptive pill,oral_contraceptive_ever
+17,2814,Ever used hormone-replacement therapy (HRT),hrt_ever
+18,2834,Bilateral oophorectomy (both ovaries removed),oophorectomy_both
+19,2844,Had other major operations,major_operations_other
+20,3062,Forced vital capacity (FVC),fvc
+21,3063,Forced expiratory volume in 1-second (FEV1),fev1
+22,3064,Peak expiratory flow (PEF),pef
+23,3079,Pace-maker,pacemaker
+24,3140,Pregnant,pregnant
+25,3147,"Heel quantitative ultrasound index (QUI), direct entry",heel_qui
+26,3148,Heel bone mineral density (BMD),heel_bmd
+27,3393,Hearing aid user,hearing_aid
+28,3526,Mother's age at death,mother_age_death
+29,4079,"Diastolic blood pressure, automated reading",diastolic_bp
+30,4080,"Systolic blood pressure, automated reading",systolic_bp
+31,6138,Qualifications,qualifications
+32,6141,How are people in household related to participant,household_relationship
+33,6142,Current employment status,employment_status
+34,6143,Transport type for commuting to job workplace,commute_transport
+35,6145,"Illness, injury, bereavement, stress in last 2 years",illness_injury_stress_2y
+36,6149,Mouth/teeth dental problems,dental_problems
+37,6150,Vascular/heart problems diagnosed by doctor,vascular_heart_diagnosed
+38,6152,"Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",clot_lung_skin_allergy_diagnosed
+39,6153,"Medication for cholesterol, blood pressure, diabetes, or take exogenous hormones",meds_chol_bp_diabetes_hormone
+40,6154,"Medication for pain relief, constipation, heartburn",meds_pain_constipation_heartburn
+41,6155,Vitamin and mineral supplements,vitamin_mineral_supp
+42,6159,Pain type(s) experienced in last month,pain_type_month
+43,6160,Leisure/social activities,leisure_social_activities
+44,6162,Types of transport used (excluding work),transport_nonwork
+45,6164,Types of physical activity in last 4 weeks,physical_activity_4w
+46,20022,Birth weight,birth_weight
+47,20023,Mean time to correctly identify matches,match_id_time_mean
+48,20116,Smoking status,smoking_status
+49,20117,Alcohol drinker status,alcohol_status
+0,20118,Home area population density - urban or rural,pop_density
+1,20127,Neuroticism score,neuroticism_score
+2,20150,"Forced expiratory volume in 1-second (FEV1), Best measure",fev1_best
+3,20151,"Forced vital capacity (FVC), Best measure",fvc_best
+4,20153,"Forced expiratory volume in 1-second (FEV1), predicted",fev1_pred
+5,20154,"Forced expiratory volume in 1-second (FEV1), predicted percentage",fev1_pred_perc
+6,20160,Ever smoked,smoked_ever
+7,20256,Forced expiratory volume in 1-second (FEV1) Z-score,fev1_z_score
+8,20257,Forced vital capacity (FVC) Z-score,fvc_z_score
+9,20258,FEV1/ FVC ratio Z-score,fev1_fvc_z_score
+10,20280,Glucose-lactate,glucose_lactate
+11,20281,Spectrometer-corrected alanine,alanine_spectro
+12,21000,Ethnic background,ethnic_background
+13,21001,Body mass index (BMI),bmi
+14,21002,Weight,weight
+15,21003,Age when attended assessment centre,assessment_age
+1343,21007,Imputation from genotype (TOPmed),imputation_gen_topmed
+1344,21008,Imputation from genotype (Genomics England),imputation_gen_genomics_england
+16,22001,Genetic sex,genetic_sex
+17,22003,Heterozygosity,heterozygosity
+18,22004,"Heterozygosity, PCA corrected",heterozygosity_pca
+19,22005,Missingness,missingness
+20,22006,Genetic ethnic grouping,genetic_ethnic_group
+21,22009,Genetic principal components,genetic_pc
+22,22021,Genetic kinship to other participants,genetic_kinship
+23,22189,Townsend deprivation index at recruitment,townsend_index
+24,23098,Weight,weight
+25,23099,Body fat percentage,body_fat_perc
+26,23100,Whole body fat mass,body_fat_mass
+27,23101,Whole body fat-free mass,body_fatfree_mass
+28,23102,Whole body water mass,body_water_mass
+29,23104,Body mass index (BMI),bmi
+30,23105,Basal metabolic rate,basal_metabolic_rate
+31,23106,Impedance of whole body,body_impedance
+32,23127,Trunk fat percentage,trunk_fat_perc
+33,23128,Trunk fat mass,trunk_fat_mass
+34,23129,Trunk fat-free mass,trunk_fatfree_mass
+35,23400,Total Cholesterol,chol_total
+36,23401,Total Cholesterol Minus HDL-C,chol_total_minus_hdl
+37,23402,"Remnant Cholesterol (Non-HDL, Non-LDL -Cholesterol)",chol_remnant
+38,23403,VLDL Cholesterol,chol_vldl
+39,23404,Clinical LDL Cholesterol,chol_ldl_clinical
+40,23405,LDL Cholesterol,chol_ldl
+41,23406,HDL Cholesterol,chol_hdl
+42,23407,Total Triglycerides,triglycerides_total
+43,23408,Triglycerides in VLDL,triglycerides_vldl
+44,23409,Triglycerides in LDL,triglycerides_ldl
+45,23410,Triglycerides in HDL,triglycerides_hdl
+46,23411,Total Phospholipids in Lipoprotein Particles,phospholipids_total
+47,23412,Phospholipids in VLDL,phospholipids_vldl
+48,23413,Phospholipids in LDL,phospholipids_ldl
+49,23414,Phospholipids in HDL,phospholipids_hdl
+0,23415,Total Esterified Cholesterol,chol_esterified_total
+1,23416,Cholesteryl Esters in VLDL,chol_ester_vldl
+2,23417,Cholesteryl Esters in LDL,chol_ester_ldl
+3,23418,Cholesteryl Esters in HDL,chol_ester_hdl
+4,23419,Total Free Cholesterol,chol_free_total
+5,23420,Free Cholesterol in VLDL,chol_free_vldl
+6,23421,Free Cholesterol in LDL,chol_free_ldl
+7,23422,Free Cholesterol in HDL,chol_free_hdl
+8,23423,Total Lipids in Lipoprotein Particles,lipids_total
+9,23424,Total Lipids in VLDL,lipids_vldl
+10,23425,Total Lipids in LDL,lipids_ldl
+11,23426,Total Lipids in HDL,lipids_hdl
+12,23427,Total Concentration of Lipoprotein Particles,lipoprot_conc_total
+13,23428,Concentration of VLDL Particles,conc_vldl
+14,23429,Concentration of LDL Particles,conc_ldl
+15,23430,Concentration of HDL Particles,conc_hdl
+16,23431,Average Diameter for VLDL Particles,diameter_vldl_avg
+17,23432,Average Diameter for LDL Particles,diameter_ldl_avg
+18,23433,Average Diameter for HDL Particles,diameter_hdl_avg
+19,23434,Phosphoglycerides,phosphoglycerides
+20,23435,Triglycerides to Phosphoglycerides ratio,triglycerides_phosphoglycerides_ratio
+21,23436,Total Cholines,cholines_total
+22,23437,Phosphatidylcholines,phosphatidylcholines
+23,23438,Sphingomyelins,sphingomyelins
+24,23439,Apolipoprotein B,apo_b
+25,23440,Apolipoprotein A1,apo_a1
+26,23441,Apolipoprotein B to Apolipoprotein A1 ratio,apob_apoa1_ratio
+27,23442,Total Fatty Acids,fatty_acids_total
+28,23443,Degree of Unsaturation,unsaturation_degree
+29,23444,Omega-3 Fatty Acids,omega3
+30,23445,Omega-6 Fatty Acids,omega6
+31,23446,Polyunsaturated Fatty Acids,polyunsat_fatty_acids
+32,23447,Monounsaturated Fatty Acids,monounsat_fatty_acids
+33,23448,Saturated Fatty Acids,sat_fatty_acids
+34,23449,Linoleic Acid,linoleic_acid
+35,23450,Docosahexaenoic Acid,docosahexaenoic_acid
+36,23451,Omega-3 Fatty Acids to Total Fatty Acids percentage,omega3_total_fatty_perc
+37,23452,Omega-6 Fatty Acids to Total Fatty Acids percentage,omega6_total_fatty_perc
+38,23453,Polyunsaturated Fatty Acids to Total Fatty Acids percentage,polyunsat_fatty_acids_total_perc
+39,23454,Monounsaturated Fatty Acids to Total Fatty Acids percentage,monounsat_fatty__acids_total_perc
+40,23455,Saturated Fatty Acids to Total Fatty Acids percentage,sat_fatty_acids_total_perc
+41,23456,Linoleic Acid to Total Fatty Acids percentage,linoleic_fatty_total_perc
+42,23457,Docosahexaenoic Acid to Total Fatty Acids percentage,docosahexaenoic_fatty_total_perc
+43,23458,Polyunsaturated Fatty Acids to Monounsaturated Fatty Acids ratio,polyunsat_monounsat_ratio
+44,23459,Omega-6 Fatty Acids to Omega-3 Fatty Acids ratio,omega6_omega3_ratio
+45,23460,Alanine,alanine
+46,23461,Glutamine,glutamine
+47,23462,Glycine,glycine
+48,23463,Histidine,histidine
+49,23464,Total Concentration of Branched-Chain Amino Acids (Leucine + Isoleucine + Valine),bcaa_total_conc
+0,23465,Isoleucine,isoleucine
+1,23466,Leucine,leucine
+2,23467,Valine,valine
+3,23468,Phenylalanine,phenylalanine
+4,23469,Tyrosine,tyrosine
+5,23470,Glucose,glucose
+6,23471,Lactate,lactate
+7,23472,Pyruvate,pyruvate
+8,23473,Citrate,citrate
+9,23474,3-Hydroxybutyrate,hydroxybutyrate_3
+10,23475,Acetate,acetate
+11,23476,Acetoacetate,acetoacetate
+12,23477,Acetone,acetone
+13,23478,Creatinine,creatinine
+14,23479,Albumin,albumin
+15,23480,Glycoprotein Acetyls,glycoprotein_acetyls
+16,23481,Concentration of Chylomicrons and Extremely Large VLDL Particles,conc_chylomicrons_exlarge_vldl
+17,23482,Total Lipids in Chylomicrons and Extremely Large VLDL,lipids_chylomicrons_exlarge_vldl
+18,23483,Phospholipids in Chylomicrons and Extremely Large VLDL,phospholipids_chylomicrons_exlarge_vldl
+19,23484,Cholesterol in Chylomicrons and Extremely Large VLDL,chol_chylomicrons_exlarge_vldl
+20,23485,Cholesteryl Esters in Chylomicrons and Extremely Large VLDL,chol_ester_chylomicrons_exlarge_vldl
+21,23486,Free Cholesterol in Chylomicrons and Extremely Large VLDL,chol_free_chylomicrons_exlarge_vldl
+22,23487,Triglycerides in Chylomicrons and Extremely Large VLDL,triglycerides_chylomicrons_exlarge_vldl
+23,23488,Concentration of Very Large VLDL Particles,conc_vlarge_vldl
+24,23489,Total Lipids in Very Large VLDL,lipids_vlarge_vldl
+25,23490,Phospholipids in Very Large VLDL,phospholipids_vlarge_vldl
+26,23491,Cholesterol in Very Large VLDL,chol_vlarge_vldl
+27,23492,Cholesteryl Esters in Very Large VLDL,chol_ester_vlarge_vldl
+28,23493,Free Cholesterol in Very Large VLDL,chol_free_vlarge_vldl
+29,23494,Triglycerides in Very Large VLDL,triglycerides_vlarge_vldl
+30,23495,Concentration of Large VLDL Particles,conc_large_vldl
+31,23496,Total Lipids in Large VLDL,lipids_large_vldl
+32,23497,Phospholipids in Large VLDL,phospholipids_large_vldl
+33,23498,Cholesterol in Large VLDL,chol_large_vldl
+34,23499,Cholesteryl Esters in Large VLDL,chol_ester_large_vldl
+35,23500,Free Cholesterol in Large VLDL,chol_free_large_vldl
+36,23501,Triglycerides in Large VLDL,triglycerides_large_vldl
+37,23502,Concentration of Medium VLDL Particles,conc_medium_vldl
+38,23503,Total Lipids in Medium VLDL,lipids_medium_vldl
+39,23504,Phospholipids in Medium VLDL,phospholipids_medium_vldl
+40,23505,Cholesterol in Medium VLDL,chol_medium_vldl
+41,23506,Cholesteryl Esters in Medium VLDL,chol_ester_medium_vldl
+42,23507,Free Cholesterol in Medium VLDL,chol_free_medium_vldl
+43,23508,Triglycerides in Medium VLDL,triglycerides_medium_vldl
+44,23509,Concentration of Small VLDL Particles,conc_small_vldl
+45,23510,Total Lipids in Small VLDL,lipids_small_vldl
+46,23511,Phospholipids in Small VLDL,phospholipids_small_vldl
+47,23512,Cholesterol in Small VLDL,chol_small_vldl
+48,23513,Cholesteryl Esters in Small VLDL,chol_ester_small_vldl
+49,23514,Free Cholesterol in Small VLDL,chol_free_small_vldl
+0,23515,Triglycerides in Small VLDL,triglycerides_small_vldl
+1,23516,Concentration of Very Small VLDL Particles,conc_vsmall_vldl
+2,23517,Total Lipids in Very Small VLDL,lipids_vsmall_vldl
+3,23518,Phospholipids in Very Small VLDL,phospholipids_vsmall_vldl
+4,23519,Cholesterol in Very Small VLDL,chol_vsmall_vldl
+5,23520,Cholesteryl Esters in Very Small VLDL,chol_ester_vsmall_vldl
+6,23521,Free Cholesterol in Very Small VLDL,chol_free_vsmall_vldl
+7,23522,Triglycerides in Very Small VLDL,triglycerides_vsmall_vldl
+8,23523,Concentration of IDL Particles,conc_idl
+9,23524,Total Lipids in IDL,lipids_idl
+10,23525,Phospholipids in IDL,phospholipids_idl
+11,23526,Cholesterol in IDL,chol_idl
+12,23527,Cholesteryl Esters in IDL,chol_ester_idl
+13,23528,Free Cholesterol in IDL,chol_free_idl
+14,23529,Triglycerides in IDL,triglycerides_idl
+15,23530,Concentration of Large LDL Particles,conc_large_ldl
+16,23531,Total Lipids in Large LDL,lipids_large_ldl
+17,23532,Phospholipids in Large LDL,phospholipids_large_ldl
+18,23533,Cholesterol in Large LDL,chol_large_ldl
+19,23534,Cholesteryl Esters in Large LDL,chol_ester_large_ldl
+20,23535,Free Cholesterol in Large LDL,chol_free_large_ldl
+21,23536,Triglycerides in Large LDL,triglycerides_large_ldl
+22,23537,Concentration of Medium LDL Particles,conc_medium_ldl
+23,23538,Total Lipids in Medium LDL,lipids_medium_ldl
+24,23539,Phospholipids in Medium LDL,phospholipids_medium_ldl
+25,23540,Cholesterol in Medium LDL,chol_medium_ldl
+26,23541,Cholesteryl Esters in Medium LDL,chol_ester_medium_ldl
+27,23542,Free Cholesterol in Medium LDL,chol_free_medium_ldl
+28,23543,Triglycerides in Medium LDL,triglycerides_medium_ldl
+29,23544,Concentration of Small LDL Particles,conc_small_ldl
+30,23545,Total Lipids in Small LDL,lipids_small_ldl
+31,23546,Phospholipids in Small LDL,phospholipids_small_ldl
+32,23547,Cholesterol in Small LDL,chol_small_ldl
+33,23548,Cholesteryl Esters in Small LDL,chol_ester_small_ldl
+34,23549,Free Cholesterol in Small LDL,chol_free_small_ldl
+35,23550,Triglycerides in Small LDL,triglycerides_small_ldl
+36,23551,Concentration of Very Large HDL Particles,conc_vlarge_hdl
+37,23552,Total Lipids in Very Large HDL,lipids_vlarge_hdl
+38,23553,Phospholipids in Very Large HDL,phospholipids_vlarge_hdl
+39,23554,Cholesterol in Very Large HDL,chol_vlarge_hdl
+40,23555,Cholesteryl Esters in Very Large HDL,chol_ester_vlarge_hdl
+41,23556,Free Cholesterol in Very Large HDL,chol_free_vlarge_hdl
+42,23557,Triglycerides in Very Large HDL,triglycerides_vlarge_hdl
+43,23558,Concentration of Large HDL Particles,conc_large_hdl
+44,23559,Total Lipids in Large HDL,lipids_large_hdl
+45,23560,Phospholipids in Large HDL,phospholipids_large_hdl
+46,23561,Cholesterol in Large HDL,chol_large_hdl
+47,23562,Cholesteryl Esters in Large HDL,chol_ester_large_hdl
+48,23563,Free Cholesterol in Large HDL,chol_free_large_hdl
+49,23564,Triglycerides in Large HDL,triglycerides_large_hdl
+0,23565,Concentration of Medium HDL Particles,conc_medium_hdl
+1,23566,Total Lipids in Medium HDL,lipids_medium_hdl
+2,23567,Phospholipids in Medium HDL,phospholipids_medium_hdl
+3,23568,Cholesterol in Medium HDL,chol_medium_hdl
+4,23569,Cholesteryl Esters in Medium HDL,chol_ester_medium_hdl
+5,23570,Free Cholesterol in Medium HDL,chol_free_medium_hdl
+6,23571,Triglycerides in Medium HDL,triglycerides_medium_hdl
+7,23572,Concentration of Small HDL Particles,conc_small_hdl
+8,23573,Total Lipids in Small HDL,lipids_small_hdl
+9,23574,Phospholipids in Small HDL,phospholipids_small_hdl
+10,23575,Cholesterol in Small HDL,chol_small_hdl
+11,23576,Cholesteryl Esters in Small HDL,chol_ester_small_hdl
+12,23577,Free Cholesterol in Small HDL,chol_free_small_hdl
+13,23578,Triglycerides in Small HDL,triglycerides_small_hdl
+14,23579,Phospholipids to Total Lipids in Chylomicrons and Extremely Large VLDL percentage,phospholipids_lipids_exlarge_vldl_perc
+15,23580,Cholesterol to Total Lipids in Chylomicrons and Extremely Large VLDL percentage,chol_lipids_exlarge_vldl_perc
+16,23581,Cholesteryl Esters to Total Lipids in Chylomicrons and Extremely Large VLDL percentage,chol_ester_lipids_exlarge_vldl_perc
+17,23582,Free Cholesterol to Total Lipids in Chylomicrons and Extremely Large VLDL percentage,chol_free_lipids_exlarge_vldl_perc
+18,23583,Triglycerides to Total Lipids in Chylomicrons and Extremely Large VLDL percentage,triglycerides_lipids_exlarge_vldl_perc
+19,23584,Phospholipids to Total Lipids in Very Large VLDL percentage,phospholipids_lipids_vlarge_vldl_perc
+20,23585,Cholesterol to Total Lipids in Very Large VLDL percentage,chol_lipids_vlarge_vldl_perc
+21,23586,Cholesteryl Esters to Total Lipids in Very Large VLDL percentage,chol_ester_lipids_vlarge_vldl_perc
+22,23587,Free Cholesterol to Total Lipids in Very Large VLDL percentage,chol_free_lipids_vlarge_vldl_perc
+23,23588,Triglycerides to Total Lipids in Very Large VLDL percentage,triglycerides_lipids_vlarge_vldl_perc
+24,23589,Phospholipids to Total Lipids in Large VLDL percentage,phospholipids_lipids_large_vldl_perc
+25,23590,Cholesterol to Total Lipids in Large VLDL percentage,chol_lipids_large_vldl_perc
+26,23591,Cholesteryl Esters to Total Lipids in Large VLDL percentage,chol_ester_lipids_large_vldl_perc
+27,23592,Free Cholesterol to Total Lipids in Large VLDL percentage,chol_free_lipids_large_vldl_perc
+28,23593,Triglycerides to Total Lipids in Large VLDL percentage,triglycerides_lipids_large_vldl_perc
+29,23594,Phospholipids to Total Lipids in Medium VLDL percentage,phospholipids_lipids_medium_vldl_perc
+30,23595,Cholesterol to Total Lipids in Medium VLDL percentage,chol_lipids_medium_vldl_perc
+31,23596,Cholesteryl Esters to Total Lipids in Medium VLDL percentage,chol_ester_lipids_medium_vldl_perc
+32,23597,Free Cholesterol to Total Lipids in Medium VLDL percentage,chol_free_lipids_medium_vldl_perc
+33,23598,Triglycerides to Total Lipids in Medium VLDL percentage,triglycerides_lipids_medium_vldl_perc
+34,23599,Phospholipids to Total Lipids in Small VLDL percentage,phospholipids_lipids_small_vldl_perc
+35,23600,Cholesterol to Total Lipids in Small VLDL percentage,chol_lipids_small_vldl_perc
+36,23601,Cholesteryl Esters to Total Lipids in Small VLDL percentage,chol_ester_lipids_small_vldl_perc
+37,23602,Free Cholesterol to Total Lipids in Small VLDL percentage,chol_free_lipids_small_vldl_perc
+38,23603,Triglycerides to Total Lipids in Small VLDL percentage,triglycerides_lipids_small_vldl_perc
+39,23604,Phospholipids to Total Lipids in Very Small VLDL percentage,phospholipids_lipids_vsmall_vldl_perc
+40,23605,Cholesterol to Total Lipids in Very Small VLDL percentage,chol_lipids_vsmall_vldl_perc
+41,23606,Cholesteryl Esters to Total Lipids in Very Small VLDL percentage,chol_ester_lipids_vsmall_vldl_perc
+42,23607,Free Cholesterol to Total Lipids in Very Small VLDL percentage,chol_free_lipids_vsmall_vldl_perc
+43,23608,Triglycerides to Total Lipids in Very Small VLDL percentage,triglycerides_lipids_vsmall_vldl_perc
+44,23609,Phospholipids to Total Lipids in IDL percentage,phospholipids_lipids_idl_perc
+45,23610,Cholesterol to Total Lipids in IDL percentage,chol_lipids_idl_perc
+46,23611,Cholesteryl Esters to Total Lipids in IDL percentage,chol_ester_lipids_idl_perc
+47,23612,Free Cholesterol to Total Lipids in IDL percentage,chol_free_lipids_idl_perc
+48,23613,Triglycerides to Total Lipids in IDL percentage,triglycerides_lipids_idl_perc
+49,23614,Phospholipids to Total Lipids in Large LDL percentage,phospholipids_lipids_large_ldl_perc
+0,23615,Cholesterol to Total Lipids in Large LDL percentage,chol_lipids_large_ldl_perc
+1,23616,Cholesteryl Esters to Total Lipids in Large LDL percentage,chol_ester_lipids_large_ldl_perc
+2,23617,Free Cholesterol to Total Lipids in Large LDL percentage,chol_free_lipids_large_ldl_perc
+3,23618,Triglycerides to Total Lipids in Large LDL percentage,triglycerides_lipids_large_ldl_perc
+4,23619,Phospholipids to Total Lipids in Medium LDL percentage,phospholipids_lipids_medium_ldl_perc
+5,23620,Cholesterol to Total Lipids in Medium LDL percentage,chol_lipids_medium_ldl_perc
+6,23621,Cholesteryl Esters to Total Lipids in Medium LDL percentage,chol_ester_lipids_medium_ldl_perc
+7,23622,Free Cholesterol to Total Lipids in Medium LDL percentage,chol_free_lipids_medium_ldl_perc
+8,23623,Triglycerides to Total Lipids in Medium LDL percentage,triglycerides_lipids_medium_ldl_perc
+9,23624,Phospholipids to Total Lipids in Small LDL percentage,phospholipids_lipids_small_ldl_perc
+10,23625,Cholesterol to Total Lipids in Small LDL percentage,chol_lipids_small_ldl_perc
+11,23626,Cholesteryl Esters to Total Lipids in Small LDL percentage,chol_ester_lipids_small_ldl_perc
+12,23627,Free Cholesterol to Total Lipids in Small LDL percentage,chol_free_lipids_small_ldl_perc
+13,23628,Triglycerides to Total Lipids in Small LDL percentage,triglycerides_lipids_small_ldl_perc
+14,23629,Phospholipids to Total Lipids in Very Large HDL percentage,phospholipids_lipids_vlarge_hdl_perc
+15,23630,Cholesterol to Total Lipids in Very Large HDL percentage,chol_lipids_vlarge_hdl_perc
+16,23631,Cholesteryl Esters to Total Lipids in Very Large HDL percentage,chol_ester_lipids_vlarge_hdl_perc
+17,23632,Free Cholesterol to Total Lipids in Very Large HDL percentage,chol_free_lipids_vlarge_hdl_perc
+18,23633,Triglycerides to Total Lipids in Very Large HDL percentage,triglycerides_lipids_vlarge_hdl_perc
+19,23634,Phospholipids to Total Lipids in Large HDL percentage,phospholipids_lipids_large_hdl_perc
+20,23635,Cholesterol to Total Lipids in Large HDL percentage,chol_lipids_large_hdl_perc
+21,23636,Cholesteryl Esters to Total Lipids in Large HDL percentage,chol_ester_lipids_large_hdl_perc
+22,23637,Free Cholesterol to Total Lipids in Large HDL percentage,chol_free_lipids_large_hdl_perc
+23,23638,Triglycerides to Total Lipids in Large HDL percentage,triglycerides_lipids_large_hdl_perc
+24,23639,Phospholipids to Total Lipids in Medium HDL percentage,phospholipids_lipids_medium_hdl_perc
+25,23640,Cholesterol to Total Lipids in Medium HDL percentage,chol_lipids_medium_hdl_perc
+26,23641,Cholesteryl Esters to Total Lipids in Medium HDL percentage,chol_ester_lipids_medium_hdl_perc
+27,23642,Free Cholesterol to Total Lipids in Medium HDL percentage,chol_free_lipids_medium_hdl_perc
+28,23643,Triglycerides to Total Lipids in Medium HDL percentage,triglycerides_lipids_medium_hdl_perc
+29,23644,Phospholipids to Total Lipids in Small HDL percentage,phospholipids_lipids_small_hdl_perc
+30,23645,Cholesterol to Total Lipids in Small HDL percentage,chol_lipids_small_hdl_perc
+31,23646,Cholesteryl Esters to Total Lipids in Small HDL percentage,chol_ester_lipids_small_hdl_perc
+32,23647,Free Cholesterol to Total Lipids in Small HDL percentage,chol_free_lipids_small_hdl_perc
+33,23648,Triglycerides to Total Lipids in Small HDL percentage,triglycerides_lipids_small_hdl_perc
+34,24500,"Greenspace percentage, buffer 1000m",greenspace_perc_1000m
+35,24501,"Domestic garden percentage, buffer 1000m",garden_perc_1000m
+36,24503,"Greenspace percentage, buffer 300m",greenspace_perc_300m
+37,24504,"Domestic garden percentage, buffer 300m",garden_perc_300m
+38,24505,"Water percentage, buffer 300m",water_perc_300m
+39,24506,"Natural environment percentage, buffer 1000m",natural_env_perc_1000m
+40,24507,"Natural environment percentage, buffer 300m",natural_env_perc_300m
+41,24508,Distance (Euclidean) to coast,dist_coast
+42,26201,PRS genetic principal components,prs_genetic_pc
+43,26202,Standard PRS for age at menopause (AAM),prs_age_menopause
+44,26204,Standard PRS for age-related macular degeneration (AMD),prs_age_macular_degeneration
+45,26206,Standard PRS for alzheimer's disease (AD),prs_alzheimers
+46,26210,Standard PRS for asthma (AST),prs_asthma
+47,26212,Standard PRS for atrial fibrillation (AF),prs_atrial_fibrillation
+48,26214,Standard PRS for bipolar disorder (BD),prs_bipolar
+49,26216,Standard PRS for body mass index (BMI),prs_bmi
+0,26218,Standard PRS for bowel cancer (CRC),prs_bowel_cancer
+1,26220,Standard PRS for breast cancer (BC),prs_breast_cancer
+2,26223,Standard PRS for cardiovascular disease (CVD),prs_cardiovascular_disease
+3,26225,Standard PRS for coeliac disease (CED),prs_coeliac_disease
+4,26227,Standard PRS for coronary artery disease (CAD),prs_coronary_artery_disease
+5,26229,Standard PRS for crohn's disease (CD),prs_crohns_disease
+6,26232,Standard PRS for epithelial ovarian cancer (EOC),prs_ovarian_cancer
+7,26234,Standard PRS for estimated bone mineral density t-score (EBMDT),prs_bmd_tscore
+8,26238,Standard PRS for glycated haemoglobin (HBA1C_DF),prs_glycated_haemoglobin
+9,26240,Standard PRS for height (HEIGHT),prs_height
+10,26242,Standard PRS for high density lipoprotein cholesterol (HDL),prs_hdl_chol
+11,26244,Standard PRS for hypertension (HT),prs_hypertension
+12,26246,Standard PRS for intraocular pressure (IOP),prs_intraocular_press
+13,26248,Standard PRS for ischaemic stroke (ISS),prs_ischaemic_stroke
+14,26250,Standard PRS for low density lipoprotein cholesterol (LDL_SF),prs_ldl_chol
+15,26252,Standard PRS for melanoma (MEL),prs_melanoma
+16,26254,Standard PRS for multiple sclerosis (MS),prs_multiple_sclerosis
+17,26258,Standard PRS for osteoporosis (OP),prs_osteoporosis
+18,26260,Standard PRS for parkinson's disease (PD),prs_parkinsons
+19,26265,Standard PRS for primary open angle glaucoma (POAG),prs_open_angle_glaucoma
+20,26267,Standard PRS for prostate cancer (PC),prs_prostate_cancer
+21,26269,Standard PRS for psoriasis (PSO),prs_psoriasis
+22,26273,Standard PRS for rheumatoid arthritis (RA),prs_rheumatoid_arthritis
+23,26275,Standard PRS for schizophrenia (SCZ),prs_schizophrenia
+24,26278,Standard PRS for systemic lupus erythematosus (SLE),prs_lupus_erythematosus
+25,26283,Standard PRS for type 1 diabetes (T1D),prs_type1_diabetes
+26,26285,Standard PRS for type 2 diabetes (T2D),prs_type2_diabetes
+27,26287,Standard PRS for ulcerative colitis (UC),prs_ulcerative_colitis
+28,26289,Standard PRS for venous thromboembolic disease (VTE),prs_venous_thromboembolism
+29,26410,Index of Multiple Deprivation (England),imd_eng
+30,26411,Income score (England),income_score_eng
+31,26412,Employment score (England),employment_score_eng
+32,26413,Health score (England),health_score_eng
+33,26414,Education score (England),edu_score_eng
+34,26415,Housing score (England),housing_score_eng
+35,26416,Crime score (England),crime_score_eng
+36,26417,Living environment score (England),environment_score_eng
+1998,26418,Income score (Wales),income_score_wal
+1999,26419,Employment score (Wales),employnment_score_wal
+2000,26420,Health score (Wales),health_score_wal
+2001,26421,Education score (Wales),edu_score_wal
+2002,26422,Access to services score (Wales),access_serv_score_wal
+2003,26423,Housing score (Wales),housing_score_wal
+2004,26424,Physical environment score (Wales),physical_env_score_wal
+2005,26425,Community safety score (Wales),safety_score_wal
+2006,26426,Index of Multiple Deprivation (Wales),imd_wal
+2007,26427,Index of Multiple Deprivation (Scotland),imd_scot
+2008,26428,Income score (Scotland),income_score_scot
+2009,26429,Employment score (Scotland),employnment_score_scot
+2010,26430,Health score (Scotland),health_score_scot
+2011,26431,Education score (Scotland),edu_score_scot
+2012,26432,Housing score (Scotland),housing_score_scot
+2013,26433,Access to services score (Scotland),access_serv_score_scot
+2014,26434,Crime score (Scotland),crime_score_scot
+37,30000,White blood cell (leukocyte) count,leukocyte_count
+38,30010,Red blood cell (erythrocyte) count,erythrocyte_count
+39,30020,Haemoglobin concentration,haemoglobin_conc
+40,30030,Haematocrit percentage,haematocrit_perc
+41,30040,Mean corpuscular volume,mcv
+42,30050,Mean corpuscular haemoglobin,mch
+43,30070,Red blood cell (erythrocyte) distribution width,erythrocyte_distribution_width
+44,30080,Platelet count,platelet_count
+45,30090,Platelet crit,platelet_crit
+46,30100,Mean platelet (thrombocyte) volume,mpv
+47,30110,Platelet distribution width,platelet_distribution_width
+48,30120,Lymphocyte count,lymphocyte_count
+49,30130,Monocyte count,monocyte_count
+0,30140,Neutrophill count,neutrophil_count
+1,30150,Eosinophill count,eosinophil_count
+2,30160,Basophill count,basophil_count
+3,30170,Nucleated red blood cell count,nucleated_rbc_count
+4,30180,Lymphocyte percentage,lymphocyte_perc
+5,30190,Monocyte percentage,monocyte_perc
+6,30200,Neutrophill percentage,neutrophil_perc
+7,30210,Eosinophill percentage,eosinophil_perc
+8,30220,Basophill percentage,basophil_perc
+9,30230,Nucleated red blood cell percentage,nucleated_rbc_perc
+10,30240,Reticulocyte percentage,reticulocyte_perc
+11,30250,Reticulocyte count,reticulocyte_count
+12,30260,Mean reticulocyte volume,mean_reticulocyte_vol
+13,30270,Mean sphered cell volume,mean_sphered_cell_vol
+14,30280,Immature reticulocyte fraction,immature_reticulocyte_frac
+15,30290,High light scatter reticulocyte percentage,hl_reticulocyte_perc
+16,30300,High light scatter reticulocyte count,hl_reticulocyte_count
+17,30510,Creatinine (enzymatic) in urine,creatinine_urine
+18,30520,Potassium in urine,potassium_urine
+19,30530,Sodium in urine,sodium_urine
+20,30600,Albumin,albumin
+21,30610,Alkaline phosphatase,alkaline_phosphatase
+22,30620,Alanine aminotransferase,alanine_aminotransferase
+23,30630,Apolipoprotein A,apolipoprotein_a
+24,30640,Apolipoprotein B,apolipoprotein_b
+25,30650,Aspartate aminotransferase,aspartate_aminotransferase
+26,30660,Direct bilirubin,direct_bilirubin
+27,30670,Urea,urea
+28,30680,Calcium,calcium
+29,30690,Cholesterol,cholesterol
+30,30700,Creatinine,creatinine
+31,30710,C-reactive protein,crp
+32,30720,Cystatin C,cystatin_c
+33,30730,Gamma glutamyltransferase,gamma_gt
+34,30740,Glucose,glucose
+35,30750,Glycated haemoglobin (HbA1c),hba1c
+36,30760,HDL cholesterol,hdl_chol
+37,30770,IGF-1,igf1
+38,30780,LDL direct,ldl_direct
+39,30790,Lipoprotein A,lipoprotein_a
+40,30801,Oestradiol assay date,oestradiol_date
+41,30810,Phosphate,phosphate
+42,30830,SHBG,shbg
+43,30840,Total bilirubin,total_bilirubin
+44,30850,Testosterone,testosterone
+45,30860,Total protein,total_protein
+46,30870,Triglycerides,triglycerides
+47,30880,Urate,urate
+48,30890,Vitamin D,vitamin_d
+49,41151,History of psychiatric care on admission (recoded),psychiatric_care_history

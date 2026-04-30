@@ -1,0 +1,9 @@
+{
+    "21": "Categorical (single)",
+    "11": "Integer",
+    "22": "Categorical (multiple)",
+    "31": "Continuous",
+    "41": "Text",
+    "51": "Date",
+    "101": "Compound"
+}
